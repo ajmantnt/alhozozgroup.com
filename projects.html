@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects Portfolio | Al Hozoz Group</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .portfolio-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+
+        .portfolio-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to top, rgba(10, 25, 47, 0.95), rgba(255, 107, 53, 0.4));
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 30px;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            color: white;
+        }
+
+        .portfolio-item:hover .portfolio-img {
+            transform: scale(1.1);
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-overlay h4 {
+            color: white;
+            font-size: 1.5rem;
+            transform: translateY(20px);
+            transition: 0.4s ease;
+        }
+
+        .portfolio-overlay p {
+            color: rgba(255, 255, 255, 0.8);
+            transform: translateY(20px);
+            transition: 0.4s ease 0.1s;
+        }
+
+        .portfolio-item:hover .portfolio-overlay h4,
+        .portfolio-item:hover .portfolio-overlay p {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-custom fixed-top shadow-sm" id="mainNav" style="top:0">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <i class="fa-solid fa-building me-2 float" style="color: var(--c-accent)"></i>
+                    Al Hozoz <span>Group</span>
+                </a>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="why-us.html">Why Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+                        <li class="nav-item ms-lg-3"><a class="btn-custom btn-primary-custom"
+                                href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header relative">
+        <div class="container relative z-2">
+            <h1 class="float-delay-1">Our Featured Projects</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Projects</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="py-100 bg-light-custom">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Impact in the <span class="float" style="display:inline-block">UAE</span></h2>
+                <div class="divider"></div>
+                <p>Over 100+ successfully completed technical and manpower projects.</p>
+            </div>
+
+            <!-- Filters (Visual only for HTML template) -->
+            <ul class="nav justify-content-center mb-5 gap-3">
+                <li class="nav-item"><a class="btn-custom btn-primary-custom" href="#">All Projects</a></li>
+                <li class="nav-item"><a class="btn-custom btn-outline-custom" href="#">Construction</a></li>
+                <li class="nav-item"><a class="btn-custom btn-outline-custom" href="#">Industrial</a></li>
+                <li class="nav-item"><a class="btn-custom btn-outline-custom" href="#">Maintenance</a></li>
+            </ul>
+
+            <div class="row">
+                <!-- Project 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item lift-up">
+                        <img src="https://images.unsplash.com/photo-1541888081622-4a00cb101f35?w=500" alt="Construction"
+                            class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <h4>Mega Residential Tower</h4>
+                            <p>Dubai Marina | Supplied 200+ Labor</p>
+                            <i class="fa-solid fa-arrow-right-long mt-3"
+                                style="color:var(--c-accent); font-size:1.5rem"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item lift-up float-delay-1">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=500" alt="Industrial"
+                            class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <h4>Aluminium Factory Plant</h4>
+                            <p>Sharjah | 50 Technical Welders</p>
+                            <i class="fa-solid fa-arrow-right-long mt-3"
+                                style="color:var(--c-accent); font-size:1.5rem"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item lift-up float-delay-2">
+                        <img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?w=500" alt="Commercial"
+                            class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <h4>Commercial Hub</h4>
+                            <p>Ajman Center | Complete MEP Team</p>
+                            <i class="fa-solid fa-arrow-right-long mt-3"
+                                style="color:var(--c-accent); font-size:1.5rem"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item lift-up float">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356fce?w=500" alt="Warehouse"
+                            class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <h4>Logistics Warehouse</h4>
+                            <p>JAFZA | 100+ General Laborers</p>
+                            <i class="fa-solid fa-arrow-right-long mt-3"
+                                style="color:var(--c-accent); font-size:1.5rem"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item lift-up float-delay-1">
+                        <img src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=500"
+                            alt="Infrastructure" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <h4>Highway Bridge Maintenance</h4>
+                            <p>Abu Dhabi | Civil & Carpentry Team</p>
+                            <i class="fa-solid fa-arrow-right-long mt-3"
+                                style="color:var(--c-accent); font-size:1.5rem"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item lift-up float-delay-2">
+                        <img src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=500" alt="Energy"
+                            class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <h4>Solar Power Facility</h4>
+                            <p>Al Ain | Technical Installation Staff</p>
+                            <i class="fa-solid fa-arrow-right-long mt-3"
+                                style="color:var(--c-accent); font-size:1.5rem"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer Include Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+        fetch('index.html')
+            .then(res => res.text())
+            .then(html => {
+                const doc = new DOMParser().parseFromString(html, 'text/html');
+                const footer = doc.querySelector('.footer');
+                const wa = doc.querySelector('.wa-float');
+                document.getElementById('footer-placeholder').appendChild(footer);
+                document.getElementById('footer-placeholder').appendChild(wa);
+            });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
